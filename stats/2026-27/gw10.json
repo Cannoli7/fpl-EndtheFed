@@ -1,0 +1,1750 @@
+{
+  "gameweek": 10,
+  "leagueId": 24055,
+  "generatedAt": "2026-11-09T11:43:16.712Z",
+  "stats": [
+    {
+      "name": "Nolan",
+      "entryName": "Ray Getards",
+      "entryId": 122471,
+      "playerGoals": {
+        "8": {
+          "name": "Calafiori",
+          "goals": 1
+        },
+        "15": {
+          "name": "Ødegaard",
+          "goals": 3
+        },
+        "94": {
+          "name": "Schade",
+          "goals": 3
+        },
+        "154": {
+          "name": "Palmer",
+          "goals": 3
+        },
+        "249": {
+          "name": "Barry",
+          "goals": 4
+        },
+        "464": {
+          "name": "Wissa",
+          "goals": 1
+        }
+      },
+      "benchGoals": {
+        "249": {
+          "name": "Barry",
+          "goals": 1
+        },
+        "391": {
+          "name": "Gvardiol",
+          "goals": 1
+        }
+      },
+      "playerAssists": {
+        "8": {
+          "name": "Calafiori",
+          "assists": 2
+        },
+        "94": {
+          "name": "Schade",
+          "assists": 2
+        },
+        "154": {
+          "name": "Palmer",
+          "assists": 4
+        },
+        "237": {
+          "name": "Ndiaye",
+          "assists": 1
+        },
+        "249": {
+          "name": "Barry",
+          "assists": 1
+        },
+        "391": {
+          "name": "Gvardiol",
+          "assists": 4
+        },
+        "464": {
+          "name": "Wissa",
+          "assists": 1
+        },
+        "504": {
+          "name": "Vuskovic",
+          "assists": 2
+        },
+        "554": {
+          "name": "Tzolis",
+          "assists": 2
+        },
+        "628": {
+          "name": "Barcola",
+          "assists": 3
+        }
+      },
+      "benchAssists": {
+        "125": {
+          "name": "Georginio",
+          "assists": 1
+        }
+      },
+      "playerPoints": {
+        "8": {
+          "name": "Calafiori",
+          "points": 57
+        },
+        "15": {
+          "name": "Ødegaard",
+          "points": 50
+        },
+        "94": {
+          "name": "Schade",
+          "points": 46
+        },
+        "109": {
+          "name": "Verbruggen",
+          "points": 17
+        },
+        "129": {
+          "name": "Ayari",
+          "points": 3
+        },
+        "142": {
+          "name": "James",
+          "points": 3
+        },
+        "154": {
+          "name": "Palmer",
+          "points": 47
+        },
+        "237": {
+          "name": "Ndiaye",
+          "points": 13
+        },
+        "249": {
+          "name": "Barry",
+          "points": 32
+        },
+        "254": {
+          "name": "Robinson",
+          "points": 13
+        },
+        "384": {
+          "name": "Donnarumma",
+          "points": 17
+        },
+        "387": {
+          "name": "O'Reilly",
+          "points": 7
+        },
+        "391": {
+          "name": "Gvardiol",
+          "points": 35
+        },
+        "417": {
+          "name": "Dalot",
+          "points": 2
+        },
+        "464": {
+          "name": "Wissa",
+          "points": 20
+        },
+        "504": {
+          "name": "Vuskovic",
+          "points": 38
+        },
+        "526": {
+          "name": "Solanke",
+          "points": 3
+        },
+        "554": {
+          "name": "Tzolis",
+          "points": 16
+        },
+        "628": {
+          "name": "Barcola",
+          "points": 25
+        }
+      },
+      "benchPoints": {
+        "109": {
+          "name": "Verbruggen",
+          "points": 40
+        },
+        "125": {
+          "name": "Georginio",
+          "points": 6
+        },
+        "142": {
+          "name": "James",
+          "points": 0
+        },
+        "214": {
+          "name": "Kamada",
+          "points": 5
+        },
+        "223": {
+          "name": "Mateta",
+          "points": 2
+        },
+        "249": {
+          "name": "Barry",
+          "points": 13
+        },
+        "384": {
+          "name": "Donnarumma",
+          "points": 16
+        },
+        "387": {
+          "name": "O'Reilly",
+          "points": 8
+        },
+        "391": {
+          "name": "Gvardiol",
+          "points": 9
+        },
+        "417": {
+          "name": "Dalot",
+          "points": 10
+        },
+        "464": {
+          "name": "Wissa",
+          "points": 2
+        },
+        "492": {
+          "name": "Awoniyi",
+          "points": 1
+        },
+        "526": {
+          "name": "Solanke",
+          "points": 1
+        },
+        "554": {
+          "name": "Tzolis",
+          "points": 0
+        }
+      },
+      "totalGoals": 15,
+      "totalBenchGoals": 2,
+      "totalAssists": 22,
+      "totalBenchAssists": 1,
+      "totalPoints": 444,
+      "totalBenchPoints": 113,
+      "calculatedAt": "2026-11-09T11:43:00.608Z"
+    },
+    {
+      "name": "Collin",
+      "entryName": "Robin Hood",
+      "entryId": 122472,
+      "playerGoals": {
+        "31": {
+          "name": "Konsa",
+          "goals": 1
+        },
+        "112": {
+          "name": "Van Hecke",
+          "goals": 1
+        },
+        "127": {
+          "name": "Gomez",
+          "goals": 2
+        },
+        "165": {
+          "name": "João Pedro",
+          "goals": 5
+        },
+        "167": {
+          "name": "Delap",
+          "goals": 3
+        },
+        "388": {
+          "name": "Guéhi",
+          "goals": 1
+        },
+        "399": {
+          "name": "Cherki",
+          "goals": 5
+        },
+        "454": {
+          "name": "Elanga",
+          "goals": 1
+        },
+        "480": {
+          "name": "Gibbs-White",
+          "goals": 1
+        }
+      },
+      "benchGoals": {
+        "45": {
+          "name": "McGinn",
+          "goals": 1
+        },
+        "204": {
+          "name": "Mitchell",
+          "goals": 2
+        },
+        "295": {
+          "name": "McBurnie",
+          "goals": 1
+        }
+      },
+      "playerAssists": {
+        "165": {
+          "name": "João Pedro",
+          "assists": 3
+        },
+        "388": {
+          "name": "Guéhi",
+          "assists": 1
+        },
+        "399": {
+          "name": "Cherki",
+          "assists": 2
+        },
+        "480": {
+          "name": "Gibbs-White",
+          "assists": 3
+        }
+      },
+      "benchAssists": {
+        "45": {
+          "name": "McGinn",
+          "assists": 1
+        },
+        "295": {
+          "name": "McBurnie",
+          "assists": 1
+        }
+      },
+      "playerPoints": {
+        "1": {
+          "name": "Raya",
+          "points": 60
+        },
+        "9": {
+          "name": "Hincapie",
+          "points": 1
+        },
+        "11": {
+          "name": "Mosquera",
+          "points": 6
+        },
+        "14": {
+          "name": "Eze",
+          "points": 4
+        },
+        "31": {
+          "name": "Konsa",
+          "points": 41
+        },
+        "45": {
+          "name": "McGinn",
+          "points": 0
+        },
+        "60": {
+          "name": "Hill",
+          "points": 42
+        },
+        "69": {
+          "name": "Scott",
+          "points": 6
+        },
+        "95": {
+          "name": "O.Dango",
+          "points": 5
+        },
+        "98": {
+          "name": "Janelt",
+          "points": 2
+        },
+        "112": {
+          "name": "Van Hecke",
+          "points": 19
+        },
+        "127": {
+          "name": "Gomez",
+          "points": 22
+        },
+        "165": {
+          "name": "João Pedro",
+          "points": 47
+        },
+        "167": {
+          "name": "Delap",
+          "points": 29
+        },
+        "204": {
+          "name": "Mitchell",
+          "points": 17
+        },
+        "295": {
+          "name": "McBurnie",
+          "points": 2
+        },
+        "388": {
+          "name": "Guéhi",
+          "points": 37
+        },
+        "399": {
+          "name": "Cherki",
+          "points": 54
+        },
+        "445": {
+          "name": "Thiaw",
+          "points": 13
+        },
+        "454": {
+          "name": "Elanga",
+          "points": 9
+        },
+        "460": {
+          "name": "Willock",
+          "points": 8
+        },
+        "480": {
+          "name": "Gibbs-White",
+          "points": 39
+        },
+        "490": {
+          "name": "Wood",
+          "points": 2
+        },
+        "553": {
+          "name": "Isidor",
+          "points": 1
+        }
+      },
+      "benchPoints": {
+        "11": {
+          "name": "Mosquera",
+          "points": 0
+        },
+        "14": {
+          "name": "Eze",
+          "points": 0
+        },
+        "31": {
+          "name": "Konsa",
+          "points": 4
+        },
+        "45": {
+          "name": "McGinn",
+          "points": 10
+        },
+        "98": {
+          "name": "Janelt",
+          "points": 0
+        },
+        "127": {
+          "name": "Gomez",
+          "points": 5
+        },
+        "165": {
+          "name": "João Pedro",
+          "points": 0
+        },
+        "167": {
+          "name": "Delap",
+          "points": 1
+        },
+        "204": {
+          "name": "Mitchell",
+          "points": 16
+        },
+        "208": {
+          "name": "Sarr",
+          "points": 0
+        },
+        "248": {
+          "name": "Beto",
+          "points": 1
+        },
+        "295": {
+          "name": "McBurnie",
+          "points": 12
+        },
+        "388": {
+          "name": "Guéhi",
+          "points": 0
+        },
+        "399": {
+          "name": "Cherki",
+          "points": 0
+        },
+        "445": {
+          "name": "Thiaw",
+          "points": 3
+        },
+        "454": {
+          "name": "Elanga",
+          "points": 0
+        },
+        "467": {
+          "name": "Sels",
+          "points": 23
+        },
+        "480": {
+          "name": "Gibbs-White",
+          "points": 0
+        },
+        "490": {
+          "name": "Wood",
+          "points": 0
+        },
+        "553": {
+          "name": "Isidor",
+          "points": 3
+        }
+      },
+      "totalGoals": 20,
+      "totalBenchGoals": 4,
+      "totalAssists": 9,
+      "totalBenchAssists": 2,
+      "totalPoints": 466,
+      "totalBenchPoints": 78,
+      "calculatedAt": "2026-11-09T11:43:02.919Z"
+    },
+    {
+      "name": "Stu",
+      "entryName": "CHANGE NAME",
+      "entryId": 122473,
+      "playerGoals": {
+        "4": {
+          "name": "Gabriel",
+          "goals": 1
+        },
+        "236": {
+          "name": "Dewsbury-Hall",
+          "goals": 3
+        },
+        "335": {
+          "name": "Stach",
+          "goals": 1
+        },
+        "346": {
+          "name": "Calvert-Lewin",
+          "goals": 3
+        },
+        "368": {
+          "name": "Szoboszlai",
+          "goals": 1
+        },
+        "426": {
+          "name": "B.Fernandes",
+          "goals": 4
+        }
+      },
+      "benchGoals": {},
+      "playerAssists": {
+        "236": {
+          "name": "Dewsbury-Hall",
+          "assists": 1
+        },
+        "346": {
+          "name": "Calvert-Lewin",
+          "assists": 1
+        },
+        "368": {
+          "name": "Szoboszlai",
+          "assists": 1
+        },
+        "426": {
+          "name": "B.Fernandes",
+          "assists": 2
+        },
+        "463": {
+          "name": "Woltemade",
+          "assists": 1
+        },
+        "481": {
+          "name": "Anderson",
+          "assists": 1
+        }
+      },
+      "benchAssists": {},
+      "playerPoints": {
+        "4": {
+          "name": "Gabriel",
+          "points": 66
+        },
+        "136": {
+          "name": "Welbeck",
+          "points": 9
+        },
+        "198": {
+          "name": "Henderson",
+          "points": 5
+        },
+        "202": {
+          "name": "Richards",
+          "points": 6
+        },
+        "231": {
+          "name": "Keane",
+          "points": 3
+        },
+        "236": {
+          "name": "Dewsbury-Hall",
+          "points": 50
+        },
+        "250": {
+          "name": "Leno",
+          "points": 33
+        },
+        "335": {
+          "name": "Stach",
+          "points": 33
+        },
+        "346": {
+          "name": "Calvert-Lewin",
+          "points": 39
+        },
+        "356": {
+          "name": "Virgil",
+          "points": 43
+        },
+        "368": {
+          "name": "Szoboszlai",
+          "points": 29
+        },
+        "426": {
+          "name": "B.Fernandes",
+          "points": 45
+        },
+        "463": {
+          "name": "Woltemade",
+          "points": 4
+        },
+        "481": {
+          "name": "Anderson",
+          "points": 29
+        },
+        "533": {
+          "name": "Mukiele",
+          "points": 29
+        }
+      },
+      "benchPoints": {
+        "136": {
+          "name": "Welbeck",
+          "points": 0
+        },
+        "198": {
+          "name": "Henderson",
+          "points": 5
+        },
+        "202": {
+          "name": "Richards",
+          "points": 21
+        },
+        "231": {
+          "name": "Keane",
+          "points": 0
+        },
+        "250": {
+          "name": "Leno",
+          "points": 6
+        },
+        "335": {
+          "name": "Stach",
+          "points": 0
+        },
+        "368": {
+          "name": "Szoboszlai",
+          "points": 0
+        },
+        "426": {
+          "name": "B.Fernandes",
+          "points": 0
+        },
+        "463": {
+          "name": "Woltemade",
+          "points": 0
+        },
+        "533": {
+          "name": "Mukiele",
+          "points": 0
+        }
+      },
+      "totalGoals": 13,
+      "totalBenchGoals": 0,
+      "totalAssists": 7,
+      "totalBenchAssists": 0,
+      "totalPoints": 423,
+      "totalBenchPoints": 32,
+      "calculatedAt": "2026-11-09T11:43:05.110Z"
+    },
+    {
+      "name": "Nick",
+      "entryName": "Go Birds",
+      "entryId": 122474,
+      "playerGoals": {
+        "12": {
+          "name": "Saka",
+          "goals": 3
+        },
+        "26": {
+          "name": "Havertz",
+          "goals": 3
+        },
+        "67": {
+          "name": "Rayan",
+          "goals": 1
+        },
+        "166": {
+          "name": "N.Jackson",
+          "goals": 5
+        },
+        "268": {
+          "name": "King",
+          "goals": 1
+        },
+        "400": {
+          "name": "Doku",
+          "goals": 1
+        },
+        "449": {
+          "name": "Hall",
+          "goals": 1
+        },
+        "453": {
+          "name": "Barnes",
+          "goals": 2
+        }
+      },
+      "benchGoals": {
+        "166": {
+          "name": "N.Jackson",
+          "goals": 1
+        },
+        "552": {
+          "name": "Brobbey",
+          "goals": 3
+        }
+      },
+      "playerAssists": {
+        "10": {
+          "name": "White",
+          "assists": 3
+        },
+        "166": {
+          "name": "N.Jackson",
+          "assists": 1
+        },
+        "200": {
+          "name": "Lacroix",
+          "assists": 1
+        },
+        "268": {
+          "name": "King",
+          "assists": 1
+        },
+        "400": {
+          "name": "Doku",
+          "assists": 2
+        },
+        "449": {
+          "name": "Hall",
+          "assists": 1
+        },
+        "453": {
+          "name": "Barnes",
+          "assists": 3
+        },
+        "552": {
+          "name": "Brobbey",
+          "assists": 1
+        }
+      },
+      "benchAssists": {},
+      "playerPoints": {
+        "10": {
+          "name": "White",
+          "points": 42
+        },
+        "12": {
+          "name": "Saka",
+          "points": 37
+        },
+        "26": {
+          "name": "Havertz",
+          "points": 35
+        },
+        "67": {
+          "name": "Rayan",
+          "points": 27
+        },
+        "166": {
+          "name": "N.Jackson",
+          "points": 45
+        },
+        "200": {
+          "name": "Lacroix",
+          "points": 24
+        },
+        "268": {
+          "name": "King",
+          "points": 32
+        },
+        "350": {
+          "name": "A.Becker",
+          "points": 40
+        },
+        "358": {
+          "name": "Kerkez",
+          "points": 1
+        },
+        "385": {
+          "name": "Trafford",
+          "points": 2
+        },
+        "389": {
+          "name": "Matheus N.",
+          "points": 1
+        },
+        "400": {
+          "name": "Doku",
+          "points": 25
+        },
+        "449": {
+          "name": "Hall",
+          "points": 32
+        },
+        "453": {
+          "name": "Barnes",
+          "points": 44
+        },
+        "552": {
+          "name": "Brobbey",
+          "points": 12
+        },
+        "580": {
+          "name": "Araujo",
+          "points": 35
+        }
+      },
+      "benchPoints": {
+        "6": {
+          "name": "Saliba",
+          "points": 0
+        },
+        "10": {
+          "name": "White",
+          "points": 0
+        },
+        "12": {
+          "name": "Saka",
+          "points": 0
+        },
+        "67": {
+          "name": "Rayan",
+          "points": 3
+        },
+        "166": {
+          "name": "N.Jackson",
+          "points": 9
+        },
+        "200": {
+          "name": "Lacroix",
+          "points": 0
+        },
+        "350": {
+          "name": "A.Becker",
+          "points": 2
+        },
+        "385": {
+          "name": "Trafford",
+          "points": 52
+        },
+        "389": {
+          "name": "Matheus N.",
+          "points": 0
+        },
+        "400": {
+          "name": "Doku",
+          "points": 0
+        },
+        "512": {
+          "name": "Kudus",
+          "points": 0
+        },
+        "552": {
+          "name": "Brobbey",
+          "points": 20
+        }
+      },
+      "totalGoals": 17,
+      "totalBenchGoals": 4,
+      "totalAssists": 13,
+      "totalBenchAssists": 0,
+      "totalPoints": 434,
+      "totalBenchPoints": 86,
+      "calculatedAt": "2026-11-09T11:43:07.391Z"
+    },
+    {
+      "name": "Tony",
+      "entryName": "Klopp Tease FC",
+      "entryId": 122475,
+      "playerGoals": {
+        "79": {
+          "name": "Evanilson",
+          "goals": 5
+        },
+        "155": {
+          "name": "Enzo",
+          "goals": 1
+        },
+        "156": {
+          "name": "Neto",
+          "goals": 2
+        },
+        "366": {
+          "name": "Wirtz",
+          "goals": 1
+        },
+        "379": {
+          "name": "Isak",
+          "goals": 6
+        },
+        "397": {
+          "name": "Semenyo",
+          "goals": 2
+        },
+        "469": {
+          "name": "N.Williams",
+          "goals": 1
+        }
+      },
+      "benchGoals": {
+        "379": {
+          "name": "Isak",
+          "goals": 1
+        },
+        "588": {
+          "name": "Khalaili",
+          "goals": 1
+        }
+      },
+      "playerAssists": {
+        "79": {
+          "name": "Evanilson",
+          "assists": 4
+        },
+        "156": {
+          "name": "Neto",
+          "assists": 1
+        },
+        "366": {
+          "name": "Wirtz",
+          "assists": 5
+        },
+        "397": {
+          "name": "Semenyo",
+          "assists": 3
+        },
+        "469": {
+          "name": "N.Williams",
+          "assists": 1
+        },
+        "512": {
+          "name": "Kudus",
+          "assists": 1
+        }
+      },
+      "benchAssists": {},
+      "playerPoints": {
+        "16": {
+          "name": "Madueke",
+          "points": 3
+        },
+        "53": {
+          "name": "Manzambi",
+          "points": 2
+        },
+        "61": {
+          "name": "Truffert",
+          "points": 7
+        },
+        "70": {
+          "name": "Kluivert",
+          "points": 7
+        },
+        "79": {
+          "name": "Evanilson",
+          "points": 61
+        },
+        "115": {
+          "name": "De Cuyper",
+          "points": 0
+        },
+        "123": {
+          "name": "Hinshelwood",
+          "points": 1
+        },
+        "155": {
+          "name": "Enzo",
+          "points": 22
+        },
+        "156": {
+          "name": "Neto",
+          "points": 31
+        },
+        "173": {
+          "name": "Thomas",
+          "points": 3
+        },
+        "223": {
+          "name": "Mateta",
+          "points": -2
+        },
+        "230": {
+          "name": "Branthwaite",
+          "points": 6
+        },
+        "233": {
+          "name": "Mykolenko",
+          "points": 6
+        },
+        "330": {
+          "name": "Bogle",
+          "points": 20
+        },
+        "362": {
+          "name": "Jacquet",
+          "points": 20
+        },
+        "366": {
+          "name": "Wirtz",
+          "points": 46
+        },
+        "379": {
+          "name": "Isak",
+          "points": 52
+        },
+        "397": {
+          "name": "Semenyo",
+          "points": 37
+        },
+        "415": {
+          "name": "Dorgu",
+          "points": 0
+        },
+        "439": {
+          "name": "Šeško",
+          "points": 2
+        },
+        "469": {
+          "name": "N.Williams",
+          "points": 28
+        },
+        "498": {
+          "name": "Senesi",
+          "points": 3
+        },
+        "512": {
+          "name": "Kudus",
+          "points": 6
+        },
+        "529": {
+          "name": "Roefs",
+          "points": 7
+        },
+        "555": {
+          "name": "Silva",
+          "points": 19
+        },
+        "556": {
+          "name": "M.Sangaré",
+          "points": 9
+        },
+        "571": {
+          "name": "Tzolakis",
+          "points": 23
+        },
+        "588": {
+          "name": "Khalaili",
+          "points": 11
+        },
+        "595": {
+          "name": "Dedić",
+          "points": 0
+        },
+        "597": {
+          "name": "Suzuki",
+          "points": 0
+        }
+      },
+      "benchPoints": {
+        "61": {
+          "name": "Truffert",
+          "points": 3
+        },
+        "155": {
+          "name": "Enzo",
+          "points": 1
+        },
+        "223": {
+          "name": "Mateta",
+          "points": 0
+        },
+        "230": {
+          "name": "Branthwaite",
+          "points": 10
+        },
+        "233": {
+          "name": "Mykolenko",
+          "points": 4
+        },
+        "330": {
+          "name": "Bogle",
+          "points": 1
+        },
+        "362": {
+          "name": "Jacquet",
+          "points": 24
+        },
+        "379": {
+          "name": "Isak",
+          "points": 9
+        },
+        "397": {
+          "name": "Semenyo",
+          "points": 0
+        },
+        "412": {
+          "name": "Lammens",
+          "points": 3
+        },
+        "439": {
+          "name": "Šeško",
+          "points": 1
+        },
+        "469": {
+          "name": "N.Williams",
+          "points": 1
+        },
+        "529": {
+          "name": "Roefs",
+          "points": 17
+        },
+        "569": {
+          "name": "Gonzalo",
+          "points": 2
+        },
+        "571": {
+          "name": "Tzolakis",
+          "points": 6
+        },
+        "588": {
+          "name": "Khalaili",
+          "points": 7
+        },
+        "595": {
+          "name": "Dedić",
+          "points": 1
+        }
+      },
+      "totalGoals": 18,
+      "totalBenchGoals": 2,
+      "totalAssists": 15,
+      "totalBenchAssists": 0,
+      "totalPoints": 430,
+      "totalBenchPoints": 90,
+      "calculatedAt": "2026-11-09T11:43:09.638Z"
+    },
+    {
+      "name": "Dan",
+      "entryName": "Resist The Commish",
+      "entryId": 122476,
+      "playerGoals": {
+        "40": {
+          "name": "Rogers",
+          "goals": 5
+        },
+        "68": {
+          "name": "Tavernier",
+          "goals": 5
+        },
+        "106": {
+          "name": "Thiago",
+          "goals": 2
+        },
+        "115": {
+          "name": "De Cuyper",
+          "goals": 1
+        },
+        "124": {
+          "name": "Groß",
+          "goals": 3
+        },
+        "229": {
+          "name": "Tarkowski",
+          "goals": 1
+        },
+        "401": {
+          "name": "Marmoush",
+          "goals": 1
+        },
+        "452": {
+          "name": "Bruno G.",
+          "goals": 2
+        },
+        "465": {
+          "name": "Osula",
+          "goals": 1
+        }
+      },
+      "benchGoals": {},
+      "playerAssists": {
+        "40": {
+          "name": "Rogers",
+          "assists": 1
+        },
+        "106": {
+          "name": "Thiago",
+          "assists": 3
+        },
+        "124": {
+          "name": "Groß",
+          "assists": 5
+        },
+        "229": {
+          "name": "Tarkowski",
+          "assists": 1
+        },
+        "237": {
+          "name": "Ndiaye",
+          "assists": 1
+        },
+        "465": {
+          "name": "Osula",
+          "assists": 1
+        }
+      },
+      "benchAssists": {
+        "115": {
+          "name": "De Cuyper",
+          "assists": 1
+        },
+        "237": {
+          "name": "Ndiaye",
+          "assists": 1
+        }
+      },
+      "playerPoints": {
+        "40": {
+          "name": "Rogers",
+          "points": 52
+        },
+        "57": {
+          "name": "Petrović",
+          "points": 9
+        },
+        "68": {
+          "name": "Tavernier",
+          "points": 58
+        },
+        "88": {
+          "name": "Kayode",
+          "points": 21
+        },
+        "106": {
+          "name": "Thiago",
+          "points": 30
+        },
+        "112": {
+          "name": "Van Hecke",
+          "points": 1
+        },
+        "113": {
+          "name": "F.Kadıoğlu",
+          "points": 8
+        },
+        "115": {
+          "name": "De Cuyper",
+          "points": 34
+        },
+        "124": {
+          "name": "Groß",
+          "points": 53
+        },
+        "226": {
+          "name": "Pickford",
+          "points": 28
+        },
+        "229": {
+          "name": "Tarkowski",
+          "points": 51
+        },
+        "237": {
+          "name": "Ndiaye",
+          "points": 7
+        },
+        "239": {
+          "name": "Garner",
+          "points": 2
+        },
+        "253": {
+          "name": "Andersen",
+          "points": 2
+        },
+        "260": {
+          "name": "Wilson",
+          "points": 4
+        },
+        "279": {
+          "name": "Ajayi",
+          "points": 14
+        },
+        "377": {
+          "name": "Munoz",
+          "points": 5
+        },
+        "401": {
+          "name": "Marmoush",
+          "points": 20
+        },
+        "452": {
+          "name": "Bruno G.",
+          "points": 28
+        },
+        "465": {
+          "name": "Osula",
+          "points": 17
+        },
+        "580": {
+          "name": "Araujo",
+          "points": 1
+        }
+      },
+      "benchPoints": {
+        "57": {
+          "name": "Petrović",
+          "points": 21
+        },
+        "113": {
+          "name": "F.Kadıoğlu",
+          "points": 0
+        },
+        "115": {
+          "name": "De Cuyper",
+          "points": 9
+        },
+        "124": {
+          "name": "Groß",
+          "points": 2
+        },
+        "226": {
+          "name": "Pickford",
+          "points": 11
+        },
+        "229": {
+          "name": "Tarkowski",
+          "points": 5
+        },
+        "237": {
+          "name": "Ndiaye",
+          "points": 8
+        },
+        "253": {
+          "name": "Andersen",
+          "points": 1
+        },
+        "279": {
+          "name": "Ajayi",
+          "points": 8
+        },
+        "334": {
+          "name": "Muharemović",
+          "points": 13
+        },
+        "401": {
+          "name": "Marmoush",
+          "points": 4
+        },
+        "452": {
+          "name": "Bruno G.",
+          "points": 0
+        },
+        "465": {
+          "name": "Osula",
+          "points": 1
+        }
+      },
+      "totalGoals": 21,
+      "totalBenchGoals": 0,
+      "totalAssists": 12,
+      "totalBenchAssists": 2,
+      "totalPoints": 445,
+      "totalBenchPoints": 83,
+      "calculatedAt": "2026-11-09T11:43:11.926Z"
+    },
+    {
+      "name": "Erick",
+      "entryName": "Please Savio me",
+      "entryId": 122477,
+      "playerGoals": {
+        "286": {
+          "name": "Belloumi",
+          "goals": 1
+        },
+        "316": {
+          "name": "Emersonn",
+          "goals": 1
+        },
+        "491": {
+          "name": "Igor Jesus",
+          "goals": 1
+        }
+      },
+      "benchGoals": {},
+      "playerAssists": {
+        "13": {
+          "name": "Rice",
+          "assists": 5
+        },
+        "201": {
+          "name": "Muñoz",
+          "assists": 1
+        },
+        "222": {
+          "name": "Strand Larsen",
+          "assists": 1
+        },
+        "233": {
+          "name": "Mykolenko",
+          "assists": 1
+        },
+        "286": {
+          "name": "Belloumi",
+          "assists": 2
+        },
+        "316": {
+          "name": "Emersonn",
+          "assists": 1
+        }
+      },
+      "benchAssists": {},
+      "playerPoints": {
+        "13": {
+          "name": "Rice",
+          "points": 50
+        },
+        "25": {
+          "name": "Gyökeres",
+          "points": 1
+        },
+        "55": {
+          "name": "Watkins",
+          "points": 0
+        },
+        "82": {
+          "name": "Kelleher",
+          "points": 35
+        },
+        "101": {
+          "name": "Henderson",
+          "points": 2
+        },
+        "157": {
+          "name": "Estêvão",
+          "points": 2
+        },
+        "201": {
+          "name": "Muñoz",
+          "points": 17
+        },
+        "222": {
+          "name": "Strand Larsen",
+          "points": 9
+        },
+        "233": {
+          "name": "Mykolenko",
+          "points": 20
+        },
+        "277": {
+          "name": "Egan",
+          "points": 13
+        },
+        "286": {
+          "name": "Belloumi",
+          "points": 21
+        },
+        "316": {
+          "name": "Emersonn",
+          "points": 24
+        },
+        "357": {
+          "name": "Frimpong",
+          "points": 4
+        },
+        "403": {
+          "name": "Sávio",
+          "points": 10
+        },
+        "429": {
+          "name": "Rashford",
+          "points": 11
+        },
+        "432": {
+          "name": "Mainoo",
+          "points": 0
+        },
+        "471": {
+          "name": "Milenković",
+          "points": 12
+        },
+        "491": {
+          "name": "Igor Jesus",
+          "points": 12
+        },
+        "499": {
+          "name": "Pedro Porro",
+          "points": 16
+        },
+        "525": {
+          "name": "Fernandes",
+          "points": 7
+        },
+        "569": {
+          "name": "Gonzalo",
+          "points": 8
+        }
+      },
+      "benchPoints": {
+        "25": {
+          "name": "Gyökeres",
+          "points": 0
+        },
+        "101": {
+          "name": "Henderson",
+          "points": 0
+        },
+        "152": {
+          "name": "Palestra",
+          "points": 0
+        },
+        "157": {
+          "name": "Estêvão",
+          "points": 1
+        },
+        "201": {
+          "name": "Muñoz",
+          "points": 0
+        },
+        "222": {
+          "name": "Strand Larsen",
+          "points": 2
+        },
+        "233": {
+          "name": "Mykolenko",
+          "points": 0
+        },
+        "357": {
+          "name": "Frimpong",
+          "points": 0
+        },
+        "403": {
+          "name": "Sávio",
+          "points": 0
+        },
+        "429": {
+          "name": "Rashford",
+          "points": 0
+        },
+        "442": {
+          "name": "Pope",
+          "points": 0
+        },
+        "491": {
+          "name": "Igor Jesus",
+          "points": 0
+        },
+        "499": {
+          "name": "Pedro Porro",
+          "points": 0
+        },
+        "525": {
+          "name": "Fernandes",
+          "points": 1
+        }
+      },
+      "totalGoals": 3,
+      "totalBenchGoals": 0,
+      "totalAssists": 11,
+      "totalBenchAssists": 0,
+      "totalPoints": 274,
+      "totalBenchPoints": 4,
+      "calculatedAt": "2026-11-09T11:43:14.489Z"
+    },
+    {
+      "name": "Matthew",
+      "entryName": "Haalandaise Sauce",
+      "entryId": 122478,
+      "playerGoals": {
+        "138": {
+          "name": "Kostoulas",
+          "goals": 1
+        },
+        "367": {
+          "name": "Gakpo",
+          "goals": 1
+        },
+        "398": {
+          "name": "Foden",
+          "goals": 1
+        },
+        "411": {
+          "name": "Haaland",
+          "goals": 9
+        },
+        "427": {
+          "name": "Mbeumo",
+          "goals": 4
+        },
+        "428": {
+          "name": "Cunha",
+          "goals": 1
+        }
+      },
+      "benchGoals": {},
+      "playerAssists": {
+        "78": {
+          "name": "Kroupi.Jr",
+          "assists": 1
+        },
+        "138": {
+          "name": "Kostoulas",
+          "assists": 1
+        },
+        "367": {
+          "name": "Gakpo",
+          "assists": 3
+        },
+        "398": {
+          "name": "Foden",
+          "assists": 2
+        },
+        "427": {
+          "name": "Mbeumo",
+          "assists": 1
+        },
+        "428": {
+          "name": "Cunha",
+          "assists": 4
+        },
+        "472": {
+          "name": "Murillo",
+          "assists": 1
+        }
+      },
+      "benchAssists": {},
+      "playerPoints": {
+        "5": {
+          "name": "J.Timber",
+          "points": 8
+        },
+        "28": {
+          "name": "Martinez",
+          "points": 20
+        },
+        "78": {
+          "name": "Kroupi.Jr",
+          "points": 6
+        },
+        "84": {
+          "name": "Collins",
+          "points": 11
+        },
+        "138": {
+          "name": "Kostoulas",
+          "points": 19
+        },
+        "140": {
+          "name": "Sánchez",
+          "points": 2
+        },
+        "367": {
+          "name": "Gakpo",
+          "points": 40
+        },
+        "390": {
+          "name": "Rúben",
+          "points": 28
+        },
+        "393": {
+          "name": "Khusanov",
+          "points": 13
+        },
+        "398": {
+          "name": "Foden",
+          "points": 21
+        },
+        "411": {
+          "name": "Haaland",
+          "points": 70
+        },
+        "427": {
+          "name": "Mbeumo",
+          "points": 46
+        },
+        "428": {
+          "name": "Cunha",
+          "points": 45
+        },
+        "472": {
+          "name": "Murillo",
+          "points": 35
+        },
+        "496": {
+          "name": "Kinsky",
+          "points": 2
+        },
+        "527": {
+          "name": "Richarlison",
+          "points": 2
+        }
+      },
+      "benchPoints": {
+        "5": {
+          "name": "J.Timber",
+          "points": 6
+        },
+        "28": {
+          "name": "Martinez",
+          "points": 0
+        },
+        "78": {
+          "name": "Kroupi.Jr",
+          "points": 0
+        },
+        "84": {
+          "name": "Collins",
+          "points": 0
+        },
+        "140": {
+          "name": "Sánchez",
+          "points": 0
+        },
+        "380": {
+          "name": "Ekitiké",
+          "points": 0
+        },
+        "393": {
+          "name": "Khusanov",
+          "points": 5
+        }
+      },
+      "totalGoals": 17,
+      "totalBenchGoals": 0,
+      "totalAssists": 13,
+      "totalBenchAssists": 0,
+      "totalPoints": 368,
+      "totalBenchPoints": 11,
+      "calculatedAt": "2026-11-09T11:43:16.712Z"
+    }
+  ]
+}
